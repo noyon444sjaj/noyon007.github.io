@@ -2,8 +2,8 @@
 <html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NOYON — Developer &amp; Digital Creator</title>
+  <meta name="viewport" content="width=device-width, spammer initial-scale=1.0" />
+  <title>NOYON — Developer &amp; Digital Creator cyber security experts</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -154,6 +154,10 @@
         <a href="https://t.me/NOYON_UID_bot" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-2xl border border-emerald-400/40 bg-emerald-950/35 hover:border-emerald-300 text-emerald-300 font-semibold text-sm transition">
           <span>🤖</span>
           <span>@NOYON_UID_bot</span>
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=61596169088509" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-2xl border border-blue-500/40 bg-blue-950/35 hover:border-blue-400 text-blue-300 font-semibold text-sm transition">
+          <span>📘</span>
+          <span>Facebook</span>
         </a>
         <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl border border-teal-500/35 bg-slate-900/70 hover:border-teal-400 text-slate-100 font-semibold text-sm transition">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -440,7 +444,7 @@
           <span class="text-teal-300 font-mono-code">&gt;_</span> Interactive Terminal
         </h2>
         <p class="text-sm text-slate-400">
-          Check commands here — <span class="font-mono-code text-teal-300">help, whoami, skills, projects, uidbot, socials, clear</span>
+          Check commands here — <span class="font-mono-code text-teal-300">help, whoami, skills, projects, uidbot, fb, socials, clear</span>
         </p>
       </div>
 
@@ -448,6 +452,7 @@
         <button onclick="runCmd('help')" class="px-3.5 py-1.5 rounded-lg border border-teal-500/30 bg-slate-900/70 hover:border-teal-400 font-mono-code text-xs text-cyan-300">help</button>
         <button onclick="runCmd('whoami')" class="px-3.5 py-1.5 rounded-lg border border-teal-500/30 bg-slate-900/70 hover:border-teal-400 font-mono-code text-xs text-cyan-300">whoami</button>
         <button onclick="runCmd('uidbot')" class="px-3.5 py-1.5 rounded-lg border border-emerald-500/30 bg-slate-900/70 hover:border-emerald-400 font-mono-code text-xs text-emerald-300">uidbot</button>
+        <button onclick="runCmd('fb')" class="px-3.5 py-1.5 rounded-lg border border-blue-500/30 bg-slate-900/70 hover:border-blue-400 font-mono-code text-xs text-blue-300">fb</button>
         <button onclick="runCmd('projects')" class="px-3.5 py-1.5 rounded-lg border border-teal-500/30 bg-slate-900/70 hover:border-teal-400 font-mono-code text-xs text-cyan-300">projects</button>
         <button onclick="runCmd('clear')" class="px-3.5 py-1.5 rounded-lg border border-rose-500/30 bg-slate-900/70 hover:border-rose-400 font-mono-code text-xs text-rose-300">clear</button>
       </div>
@@ -553,6 +558,11 @@
         <button type="submit" class="btn-neon w-full py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2">
           <span>Send Message</span>
         </button>
+
+        <a href="https://www.facebook.com/profile.php?id=61596169088509" target="_blank" rel="noopener noreferrer"
+           class="block w-full py-2.5 rounded-xl border border-blue-500/35 bg-blue-950/30 hover:border-blue-400 text-center text-xs font-mono-code text-blue-300 transition">
+          📘 Connect on Facebook
+        </a>
       </form>
     </section>
 
@@ -970,12 +980,13 @@
 
     // Interactive Terminal
     const termCmds = {
-      help: 'Available commands: help, whoami, skills, projects, uidbot, socials, clear',
+      help: 'Available commands: help, whoami, skills, projects, uidbot, fb, socials, clear',
       whoami: 'NOYON — Web & Python Developer, Digital Creator from Bangladesh.',
       skills: 'Stack: HTML5, Tailwind CSS, JavaScript, Python, Termux, GitHub, Graphic Design.',
       projects: '1. NOYON UID CHECKER (@NOYON_UID_bot)\n2. Phishing Link Checker (Python/CLI)\n3. Custom Terminal Banner (Python)\n4. Personal Portfolio (Web)',
       uidbot: 'Telegram Bot: https://t.me/NOYON_UID_bot (Use Tools -> UID Bot to validate format)',
-      socials: 'GitHub: github.com/noyon444sjaj | Bot: @NOYON_UID_bot'
+      fb: 'Facebook: https://www.facebook.com/profile.php?id=61596169088509',
+      socials: 'GitHub: github.com/noyon444sjaj | Facebook: https://www.facebook.com/profile.php?id=61596169088509 | Bot: @NOYON_UID_bot'
     };
 
     function runCmd(raw) {
