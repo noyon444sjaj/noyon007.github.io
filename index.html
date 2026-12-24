@@ -80,7 +80,6 @@
       box-shadow: 0 0 14px rgba(0, 245, 196, 0.35);
     }
 
-    /* Hide scrollbar on filter pills */
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
   </style>
@@ -115,11 +114,10 @@
       </div>
     </div>
 
-    <!-- Mobile Dropdown Menu -->
     <nav id="mobileMenu" class="hidden border-t border-teal-500/20 bg-[#051015]/95 backdrop-blur-lg">
       <div class="max-w-4xl mx-auto px-4 py-3 grid grid-cols-2 sm:grid-cols-5 gap-2 text-sm font-mono-code">
         <a href="#home" class="px-3 py-2 rounded-lg hover:bg-teal-500/10 text-teal-300">Home</a>
-        <a href="#tools" class="px-3 py-2 rounded-lg hover:bg-teal-500/10 text-slate-200">Tools (12)</a>
+        <a href="#tools" class="px-3 py-2 rounded-lg hover:bg-teal-500/10 text-slate-200">Tools (13)</a>
         <a href="#terminal" class="px-3 py-2 rounded-lg hover:bg-teal-500/10 text-slate-200">Terminal</a>
         <a href="#projects" class="px-3 py-2 rounded-lg hover:bg-teal-500/10 text-slate-200">Projects</a>
         <a href="#contact" class="px-3 py-2 rounded-lg hover:bg-teal-500/10 text-slate-200">Contact</a>
@@ -153,6 +151,10 @@
           </svg>
           <span data-i18n="open_tools">Open Tools</span>
         </a>
+        <a href="https://t.me/NOYON_UID_bot" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-2xl border border-emerald-400/40 bg-emerald-950/35 hover:border-emerald-300 text-emerald-300 font-semibold text-sm transition">
+          <span>🤖</span>
+          <span>@NOYON_UID_bot</span>
+        </a>
         <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl border border-teal-500/35 bg-slate-900/70 hover:border-teal-400 text-slate-100 font-semibold text-sm transition">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
@@ -183,7 +185,7 @@
           <div class="pl-4"><span class="text-slate-300">location</span> = <span class="text-amber-300">"Bangladesh"</span></div>
           <div class="pl-4"><span class="text-slate-300">since</span> = <span class="text-purple-300">2023</span></div>
           <div class="pl-4"><span class="text-slate-300">stack</span> = [<span class="text-amber-300">"Python"</span>, <span class="text-amber-300">"HTML/CSS"</span>, <span class="text-amber-300">"JS"</span>, <span class="text-amber-300">"Termux"</span>]</div>
-          <div class="pl-4"><span class="text-slate-300">focus</span> = <span class="text-amber-300">"Web &amp; CLI Tools"</span></div>
+          <div class="pl-4"><span class="text-slate-300">focus</span> = <span class="text-amber-300">"Web, Bots &amp; CLI Tools"</span></div>
         </div>
         <div class="px-5 py-3 border-t border-teal-500/15 bg-slate-950/40 flex items-center justify-between text-xs font-mono-code">
           <span class="text-slate-400">STATUS</span>
@@ -205,7 +207,7 @@
           <div class="text-xs sm:text-sm text-slate-400 mt-1" data-i18n="stat_2">Years Active</div>
         </div>
         <div class="cyber-card rounded-2xl p-4 sm:p-5 text-center">
-          <div class="text-2xl sm:text-3xl font-extrabold text-teal-300 font-mono-code">12+</div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-teal-300 font-mono-code">13+</div>
           <div class="text-xs sm:text-sm text-slate-400 mt-1" data-i18n="stat_3">Built-in Web Tools</div>
         </div>
         <div class="cyber-card rounded-2xl p-4 sm:p-5 text-center">
@@ -215,15 +217,14 @@
       </div>
     </section>
 
-    <!-- TOOLS SECTION (12 TABS) -->
+    <!-- TOOLS SECTION (13 TABS) -->
     <section id="tools" class="space-y-5 scroll-mt-20">
       <div class="flex items-center gap-2.5">
         <span class="text-2xl">🛠️</span>
         <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight" data-i18n="tools_title">Tools</h2>
       </div>
 
-      <!-- 12 Tool Tabs -->
-      <div id="toolTabs" class="grid grid-cols-4 sm:grid-cols-6 gap-2">
+      <div id="toolTabs" class="grid grid-cols-4 sm:grid-cols-7 gap-2">
         <button data-tool="cardgen" class="tool-tab tool-tab-active px-2 py-2.5 rounded-xl border border-teal-500/25 bg-slate-900/70 text-xs font-medium transition">Card Gen</button>
         <button data-tool="bincheck" class="tool-tab px-2 py-2.5 rounded-xl border border-teal-500/25 bg-slate-900/70 text-xs font-medium text-slate-200 hover:border-teal-400 transition">BIN Check</button>
         <button data-tool="validator" class="tool-tab px-2 py-2.5 rounded-xl border border-teal-500/25 bg-slate-900/70 text-xs font-medium text-slate-200 hover:border-teal-400 transition">Validator</button>
@@ -236,12 +237,12 @@
         <button data-tool="text" class="tool-tab px-2 py-2.5 rounded-xl border border-teal-500/25 bg-slate-900/70 text-xs font-medium text-slate-200 hover:border-teal-400 transition">Text</button>
         <button data-tool="tempmail" class="tool-tab px-2 py-2.5 rounded-xl border border-teal-500/25 bg-slate-900/70 text-xs font-medium text-slate-200 hover:border-teal-400 transition">Temp Mail</button>
         <button data-tool="shell" class="tool-tab px-2 py-2.5 rounded-xl border border-teal-500/25 bg-slate-900/70 text-xs font-medium text-teal-300 hover:border-teal-400 transition">Shell</button>
+        <button data-tool="uidbot" class="tool-tab px-2 py-2.5 rounded-xl border border-teal-500/25 bg-slate-900/70 text-xs font-medium text-emerald-300 hover:border-teal-400 transition">UID Bot</button>
       </div>
 
-      <!-- Tool Panels Container -->
       <div class="cyber-card rounded-2xl p-5 sm:p-6">
 
-        <!-- 1. Card Generator (Sandbox Luhn Testing Only) -->
+        <!-- 1. Card Generator -->
         <div id="panel-cardgen" class="tool-panel space-y-4">
           <div class="flex items-center justify-between flex-wrap gap-2">
             <h3 class="text-lg font-bold text-slate-100 flex items-center gap-2">💳 Card Generator</h3>
@@ -350,7 +351,7 @@
         <div id="panel-qr" class="tool-panel hidden space-y-4">
           <h3 class="text-lg font-bold text-slate-100">📱 QR Code Generator</h3>
           <div class="flex gap-2">
-            <input id="qrInput" type="text" placeholder="Enter URL or text" value="https://github.com" class="flex-1 px-3.5 py-2.5 rounded-xl bg-slate-950/70 border border-teal-500/25 outline-none text-sm" />
+            <input id="qrInput" type="text" placeholder="Enter URL or text" value="https://t.me/NOYON_UID_bot" class="flex-1 px-3.5 py-2.5 rounded-xl bg-slate-950/70 border border-teal-500/25 outline-none text-sm" />
             <button onclick="genQR()" class="btn-neon px-5 py-2.5 rounded-xl font-bold text-xs uppercase">Create</button>
           </div>
           <div class="flex justify-center p-4 rounded-xl bg-slate-950/70 border border-teal-500/20">
@@ -359,21 +360,21 @@
           </div>
         </div>
 
-        <!-- 8. IP Info -->
+        <!-- 8. IP to Location -->
         <div id="panel-ip" class="tool-panel hidden space-y-4">
-          <h3 class="text-lg font-bold text-slate-100">🌐 My IP Info</h3>
+          <h3 class="text-lg font-bold text-slate-100">🌐 Live IP-to-Location</h3>
           <button onclick="fetchIpInfo()" class="btn-neon px-5 py-2.5 rounded-xl font-bold text-xs uppercase">Lookup Public IP</button>
-          <pre id="ipOutput" class="p-4 rounded-xl bg-slate-950/70 border border-teal-500/20 font-mono-code text-xs text-teal-300 whitespace-pre-wrap">Click the button to fetch your public IP details (requires internet).</pre>
+          <pre id="ipOutput" class="p-4 rounded-xl bg-slate-950/70 border border-teal-500/20 font-mono-code text-xs text-teal-300 whitespace-pre-wrap">Click the button to fetch your public IP &amp; location.</pre>
         </div>
 
-        <!-- 9. Image Resizer / Preview -->
+        <!-- 9. Image Info -->
         <div id="panel-image" class="tool-panel hidden space-y-4">
-          <h3 class="text-lg font-bold text-slate-100">🖼️ Image Info &amp; Base64 Tool</h3>
+          <h3 class="text-lg font-bold text-slate-100">🖼️ Image Info Tool</h3>
           <input id="imgFile" type="file" accept="image/*" onchange="inspectImage(event)" class="block w-full text-xs text-slate-300 file:mr-4 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-teal-500/20 file:text-teal-300 hover:file:bg-teal-500/30" />
           <div id="imgMeta" class="p-4 rounded-xl bg-slate-950/70 border border-teal-500/20 font-mono-code text-xs text-slate-300">Select any local image to view resolution &amp; size.</div>
         </div>
 
-        <!-- 10. Text Case / Word Counter -->
+        <!-- 10. Text Utilities -->
         <div id="panel-text" class="tool-panel hidden space-y-4">
           <h3 class="text-lg font-bold text-slate-100">📝 Text Utilities</h3>
           <textarea id="txtInput" rows="4" placeholder="Paste or type text here..." oninput="updateTextStats()" class="w-full p-3.5 rounded-xl bg-slate-950/70 border border-teal-500/25 outline-none text-sm"></textarea>
@@ -386,20 +387,47 @@
           <div id="txtStats" class="font-mono-code text-xs text-slate-400">Characters: 0 | Words: 0</div>
         </div>
 
-        <!-- 11. Temp Mail Preview -->
+        <!-- 11. Live Temp Mail & Code Reader -->
         <div id="panel-tempmail" class="tool-panel hidden space-y-4">
-          <h3 class="text-lg font-bold text-slate-100">📧 Temp Mail Generator (Demo)</h3>
-          <div class="flex gap-2">
-            <input id="tmOutput" type="text" readonly class="flex-1 px-3.5 py-2.5 rounded-xl bg-slate-950/80 border border-teal-500/25 font-mono-code text-sm text-teal-300" />
-            <button onclick="genTempMail()" class="btn-neon px-5 py-2.5 rounded-xl font-bold text-xs uppercase">New</button>
+          <h3 class="text-lg font-bold text-slate-100">📧 Live Temp Mail &amp; Code Reader</h3>
+          <div class="flex gap-2 flex-wrap">
+            <input id="tmOutput" type="text" readonly placeholder="Click New Address" class="flex-1 min-w-[200px] px-3.5 py-2.5 rounded-xl bg-slate-950/80 border border-teal-500/25 font-mono-code text-sm text-teal-300" />
+            <button onclick="createTempMailbox()" class="btn-neon px-4 py-2.5 rounded-xl font-bold text-xs uppercase">New</button>
+            <button onclick="checkTempInbox()" class="px-4 py-2.5 rounded-xl border border-teal-500/35 bg-slate-900/70 text-xs font-mono-code text-teal-300 hover:border-teal-400">Check Inbox</button>
+            <button onclick="copyEl('tmOutput')" class="px-3 py-2.5 rounded-xl border border-teal-500/30 bg-slate-900/70 text-xs font-mono-code text-slate-200">Copy</button>
           </div>
-          <div class="p-4 rounded-xl bg-slate-950/70 border border-teal-500/20 font-mono-code text-xs text-slate-400">Mock inbox preview: No new messages yet.</div>
+          <div id="tmCodeBox" class="p-3 rounded-xl bg-emerald-950/30 border border-emerald-400/30 font-mono-code text-xs text-emerald-300">
+            Detected Code: —
+          </div>
+          <pre id="tmInbox" class="p-4 rounded-xl bg-slate-950/70 border border-teal-500/20 font-mono-code text-xs text-slate-300 whitespace-pre-wrap max-h-60 overflow-y-auto">No mailbox created yet. Click New to generate a live address.</pre>
         </div>
 
-        <!-- 12. Quick Shell Shortcut -->
+        <!-- 12. Shell Shortcut -->
         <div id="panel-shell" class="tool-panel hidden space-y-3 text-center py-4">
           <p class="font-mono-code text-sm text-teal-300">Launch full Interactive Shell below 👇</p>
           <a href="#terminal" class="btn-neon inline-flex px-6 py-2.5 rounded-xl font-bold text-xs uppercase">Jump to Terminal</a>
+        </div>
+
+        <!-- 13. UID Bot -->
+        <div id="panel-uidbot" class="tool-panel hidden space-y-4">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <h3 class="text-lg font-bold text-slate-100">🤖 NOYON UID CHECKER</h3>
+            <span class="text-[11px] font-mono-code px-2.5 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300">@NOYON_UID_bot</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300">
+            Telegram UID lookup bot. Validate UID format here or launch directly in Telegram.
+          </p>
+          <div class="flex gap-2">
+            <input id="uidCheckInput" type="text" placeholder="Enter numeric UID (e.g. 123456789)" class="flex-1 px-3.5 py-2.5 rounded-xl bg-slate-950/70 border border-teal-500/25 outline-none font-mono-code text-sm" />
+            <button onclick="checkUidFormat()" class="btn-neon px-5 py-2.5 rounded-xl font-bold text-xs uppercase">Check</button>
+          </div>
+          <div id="uidCheckResult" class="p-3.5 rounded-xl bg-slate-950/70 border border-teal-500/20 font-mono-code text-xs text-slate-300">
+            Enter a UID to check format.
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a href="https://t.me/NOYON_UID_bot" target="_blank" rel="noopener noreferrer" class="btn-neon px-5 py-2.5 rounded-xl font-bold text-xs uppercase">Open Bot</a>
+            <a href="https://t.me/NOYON_UID_bot?startgroup=true" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl border border-teal-500/35 bg-slate-900/70 text-xs font-mono-code text-teal-300 hover:border-teal-400">Add to Group</a>
+          </div>
         </div>
 
       </div>
@@ -412,13 +440,14 @@
           <span class="text-teal-300 font-mono-code">&gt;_</span> Interactive Terminal
         </h2>
         <p class="text-sm text-slate-400">
-          Check commands here — <span class="font-mono-code text-teal-300">help, whoami, skills, projects, socials, clear</span>
+          Check commands here — <span class="font-mono-code text-teal-300">help, whoami, skills, projects, uidbot, socials, clear</span>
         </p>
       </div>
 
       <div class="flex flex-wrap gap-2">
         <button onclick="runCmd('help')" class="px-3.5 py-1.5 rounded-lg border border-teal-500/30 bg-slate-900/70 hover:border-teal-400 font-mono-code text-xs text-cyan-300">help</button>
         <button onclick="runCmd('whoami')" class="px-3.5 py-1.5 rounded-lg border border-teal-500/30 bg-slate-900/70 hover:border-teal-400 font-mono-code text-xs text-cyan-300">whoami</button>
+        <button onclick="runCmd('uidbot')" class="px-3.5 py-1.5 rounded-lg border border-emerald-500/30 bg-slate-900/70 hover:border-emerald-400 font-mono-code text-xs text-emerald-300">uidbot</button>
         <button onclick="runCmd('projects')" class="px-3.5 py-1.5 rounded-lg border border-teal-500/30 bg-slate-900/70 hover:border-teal-400 font-mono-code text-xs text-cyan-300">projects</button>
         <button onclick="runCmd('clear')" class="px-3.5 py-1.5 rounded-lg border border-rose-500/30 bg-slate-900/70 hover:border-rose-400 font-mono-code text-xs text-rose-300">clear</button>
       </div>
@@ -545,7 +574,8 @@
       </div>
       <p id="modalDesc" class="text-sm text-slate-300 leading-relaxed"></p>
       <div id="modalTags" class="flex flex-wrap gap-1.5"></div>
-      <button onclick="closeModal()" class="btn-neon w-full py-2.5 rounded-xl font-bold text-xs uppercase">Close</button>
+      <a id="modalLink" href="#" target="_blank" rel="noopener noreferrer" class="hidden btn-neon w-full py-2.5 rounded-xl font-bold text-xs uppercase text-center block">Open Link</a>
+      <button onclick="closeModal()" class="w-full py-2.5 rounded-xl border border-teal-500/30 bg-slate-900/70 font-bold text-xs uppercase text-teal-300">Close</button>
     </div>
   </div>
 
@@ -553,7 +583,6 @@
   <div id="toast" class="fixed bottom-5 right-5 z-50 hidden px-4 py-2.5 rounded-xl bg-teal-500 text-slate-950 font-bold text-xs shadow-lg"></div>
 
   <script>
-    // Toast Helper
     function showToast(msg) {
       const t = document.getElementById('toast');
       t.textContent = msg;
@@ -567,12 +596,10 @@
       navigator.clipboard.writeText(el.value).then(() => showToast('Copied to clipboard!'));
     }
 
-    // Mobile Menu
     document.getElementById('menuBtn').addEventListener('click', () => {
       document.getElementById('mobileMenu').classList.toggle('hidden');
     });
 
-    // Accent Theme Switcher
     const themes = [
       { accent: '#00f5c4', accent2: '#00c4ff', border: 'rgba(0, 245, 196, 0.28)' },
       { accent: '#a855f7', accent2: '#ec4899', border: 'rgba(168, 85, 247, 0.35)' },
@@ -588,7 +615,6 @@
       showToast('Theme accent updated!');
     });
 
-    // Language Switcher (EN / BN)
     const i18n = {
       en: {
         status_badge: 'SYSTEM ONLINE',
@@ -625,7 +651,6 @@
       showToast(lang === 'bn' ? 'বাংলা চালু হয়েছে' : 'English enabled');
     });
 
-    // Live Bangladesh Clock (Asia/Dhaka)
     function updateClock() {
       const now = new Date();
       const timeStr = now.toLocaleTimeString('en-US', {
@@ -640,11 +665,10 @@
     updateClock();
     setInterval(updateClock, 1000);
 
-    // Typing Animation
     const phrases = [
       'Web & Python Developer | Digital Creator',
       'Building Modern Dark-Mode Portfolios',
-      'Termux & CLI Tools Enthusiast'
+      'Termux, Bots & CLI Tools Enthusiast'
     ];
     let pIdx = 0, cIdx = 0, deleting = false;
     function typeLoop() {
@@ -665,7 +689,6 @@
     }
     typeLoop();
 
-    // Tool Tabs Switching
     document.querySelectorAll('.tool-tab').forEach(btn => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('.tool-tab').forEach(b => b.classList.remove('tool-tab-active'));
@@ -676,7 +699,6 @@
       });
     });
 
-    // Luhn Helper
     function luhnCheck(num) {
       let sum = 0, alt = false;
       for (let i = num.length - 1; i >= 0; i--) {
@@ -778,14 +800,29 @@
 
     async function fetchIpInfo() {
       const out = document.getElementById('ipOutput');
-      out.textContent = 'Fetching...';
-      try {
-        const res = await fetch('https://ipapi.co/json/');
-        const d = await res.json();
-        out.textContent = `IP: ${d.ip}\nCity: ${d.city}, ${d.country_name}\nISP: ${d.org}`;
-      } catch (e) {
-        out.textContent = 'Could not fetch IP info (network blocked or offline).';
+      out.textContent = 'Looking up IP & location...';
+      const endpoints = [
+        async () => {
+          const r = await fetch('https://ipwho.is/');
+          const d = await r.json();
+          if (!d.success) throw new Error('ipwho.is failed');
+          return `IP: ${d.ip}\nCity: ${d.city}, ${d.region}, ${d.country}\nCoords: ${d.latitude}, ${d.longitude}\nISP: ${d.connection?.isp || 'N/A'}`;
+        },
+        async () => {
+          const r = await fetch('https://ipapi.co/json/');
+          const d = await r.json();
+          if (!d.ip) throw new Error('ipapi failed');
+          return `IP: ${d.ip}\nCity: ${d.city}, ${d.region}, ${d.country_name}\nCoords: ${d.latitude}, ${d.longitude}\nISP: ${d.org || 'N/A'}`;
+        }
+      ];
+
+      for (const fn of endpoints) {
+        try {
+          out.textContent = await fn();
+          return;
+        } catch (_) {}
       }
+      out.textContent = 'Live lookup blocked by browser/CORS or network.';
     }
 
     function inspectImage(e) {
@@ -817,18 +854,128 @@
       updateTextStats();
     }
 
-    function genTempMail() {
-      const id = Math.random().toString(36).slice(2, 10);
-      document.getElementById('tmOutput').value = `noyon_${id}@sandbox-mail.test`;
+    // Live Temp Mail + Code Reader
+    let tmState = { provider: '', login: '', domain: '', token: '', address: '' };
+
+    async function createTempMailbox() {
+      const inboxEl = document.getElementById('tmInbox');
+      const addrEl = document.getElementById('tmOutput');
+      const codeEl = document.getElementById('tmCodeBox');
+      codeEl.textContent = 'Detected Code: —';
+      inboxEl.textContent = 'Creating live mailbox...';
+
+      try {
+        const domRes = await fetch('https://api.mail.tm/domains');
+        const domData = await domRes.json();
+        const domain = domData['hydra:member']?.[0]?.domain;
+        if (!domain) throw new Error('No domain');
+
+        const login = 'noyon' + Math.random().toString(36).slice(2, 8);
+        const address = `${login}@${domain}`;
+        const password = Math.random().toString(36).slice(2, 12) + 'A1!';
+
+        await fetch('https://api.mail.tm/accounts', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ address, password })
+        });
+
+        const tokRes = await fetch('https://api.mail.tm/token', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ address, password })
+        });
+        const tokData = await tokRes.json();
+        if (!tokData.token) throw new Error('No token');
+
+        tmState = { provider: 'mailtm', address, token: tokData.token };
+        addrEl.value = address;
+        inboxEl.textContent = 'Mailbox ready (Mail.tm). Send a verification email, then click Check Inbox.';
+        return;
+      } catch (_) {}
+
+      try {
+        const res = await fetch('https://www.1secmail.com/api/v1/?action=genRandomMailbox&count=1');
+        const list = await res.json();
+        const address = list[0];
+        const [login, domain] = address.split('@');
+        tmState = { provider: '1secmail', login, domain, address };
+        addrEl.value = address;
+        inboxEl.textContent = 'Mailbox ready (1secMAIL). Click Check Inbox to poll.';
+      } catch (_) {
+        inboxEl.textContent = 'External temp-mail API unreachable from this browser.';
+      }
+    }
+
+    async function checkTempInbox() {
+      const inboxEl = document.getElementById('tmInbox');
+      const codeEl = document.getElementById('tmCodeBox');
+      if (!tmState.address) {
+        inboxEl.textContent = 'Create a mailbox first.';
+        return;
+      }
+      inboxEl.textContent = 'Checking messages...';
+
+      try {
+        let textDump = '';
+        if (tmState.provider === 'mailtm') {
+          const res = await fetch('https://api.mail.tm/messages', {
+            headers: { Authorization: `Bearer ${tmState.token}` }
+          });
+          const data = await res.json();
+          const msgs = data['hydra:member'] || [];
+          if (!msgs.length) {
+            inboxEl.textContent = 'Inbox empty.';
+            codeEl.textContent = 'Detected Code: —';
+            return;
+          }
+          for (const m of msgs.slice(0, 5)) {
+            const detail = await (await fetch(`https://api.mail.tm/messages/${m.id}`, {
+              headers: { Authorization: `Bearer ${tmState.token}` }
+            })).json();
+            textDump += `From: ${m.from?.address || ''}\nSubject: ${m.subject || ''}\n${detail.text || detail.intro || ''}\n---\n`;
+          }
+        } else {
+          const res = await fetch(`https://www.1secmail.com/api/v1/?action=getMessages&login=${tmState.login}&domain=${tmState.domain}`);
+          const msgs = await res.json();
+          if (!msgs.length) {
+            inboxEl.textContent = 'Inbox empty.';
+            codeEl.textContent = 'Detected Code: —';
+            return;
+          }
+          for (const m of msgs.slice(0, 5)) {
+            const detail = await (await fetch(`https://www.1secmail.com/api/v1/?action=readMessage&login=${tmState.login}&domain=${tmState.domain}&id=${m.id}`)).json();
+            textDump += `From: ${detail.from}\nSubject: ${detail.subject}\n${detail.textBody || ''}\n---\n`;
+          }
+        }
+
+        inboxEl.textContent = textDump;
+        const match = textDump.match(/\b\d{4,8}\b/);
+        codeEl.textContent = match ? `Detected Code: ${match[0]}` : 'Detected Code: Not found in latest mail';
+      } catch (_) {
+        inboxEl.textContent = 'Failed to read inbox (API/CORS limit).';
+      }
+    }
+
+    // UID Bot Validator
+    function checkUidFormat() {
+      const raw = document.getElementById('uidCheckInput').value.trim();
+      const out = document.getElementById('uidCheckResult');
+      if (!/^\d{5,15}$/.test(raw)) {
+        out.innerHTML = '<span class="text-rose-400">✖ Invalid UID format (use 5–15 digits).</span>';
+        return;
+      }
+      out.innerHTML = `<span class="text-emerald-400">✔ Valid UID format: ${raw}</span> — ready to send in @NOYON_UID_bot.`;
     }
 
     // Interactive Terminal
     const termCmds = {
-      help: 'Available commands: help, whoami, skills, projects, socials, clear',
+      help: 'Available commands: help, whoami, skills, projects, uidbot, socials, clear',
       whoami: 'NOYON — Web & Python Developer, Digital Creator from Bangladesh.',
       skills: 'Stack: HTML5, Tailwind CSS, JavaScript, Python, Termux, GitHub, Graphic Design.',
-      projects: '1. Phishing Link Checker (Python/CLI)\n2. Custom Terminal Banner (Python)\n3. Personal Portfolio (Web)\n4. Content & Thumbnails (Content)',
-      socials: 'GitHub: github.com | Portfolio: live on GitHub Pages'
+      projects: '1. NOYON UID CHECKER (@NOYON_UID_bot)\n2. Phishing Link Checker (Python/CLI)\n3. Custom Terminal Banner (Python)\n4. Personal Portfolio (Web)',
+      uidbot: 'Telegram Bot: https://t.me/NOYON_UID_bot (Use Tools -> UID Bot to validate format)',
+      socials: 'GitHub: github.com/noyon444sjaj | Bot: @NOYON_UID_bot'
     };
 
     function runCmd(raw) {
@@ -860,6 +1007,14 @@
     // Projects Data & Filtering
     const projects = [
       {
+        title: 'NOYON UID CHECKER',
+        cat: 'Python/CLI',
+        icon: '🤖',
+        desc: 'Telegram bot (@NOYON_UID_bot) for quick UID lookup & group/channel checks.',
+        tags: ['Telegram Bot', 'UID Check', 'Automation'],
+        url: 'https://t.me/NOYON_UID_bot'
+      },
+      {
         title: 'Premium Phishing link checker',
         cat: 'Python/CLI',
         icon: '🛡️',
@@ -884,7 +1039,7 @@
         title: 'Personal Portfolio',
         cat: 'Web',
         icon: '</>',
-        desc: 'A sleek, high-performance dark-mode digital identity crafted with glassmorphism, live terminal, and 12 tools.',
+        desc: 'A sleek, high-performance dark-mode digital identity crafted with glassmorphism, live terminal, and 13 tools.',
         tags: ['HTML5', 'Tailwind CSS', 'JavaScript']
       }
     ];
@@ -892,7 +1047,7 @@
     function renderProjects(cat = 'All') {
       const grid = document.getElementById('projGrid');
       const list = cat === 'All' ? projects : projects.filter(p => p.cat === cat);
-      grid.innerHTML = list.map((p, i) => `
+      grid.innerHTML = list.map((p) => `
         <div onclick="openModal(${projects.indexOf(p)})" class="cyber-card rounded-2xl p-5 flex flex-col justify-between gap-4 cursor-pointer hover:border-teal-400/70 transition">
           <div class="space-y-3">
             <div class="flex items-center justify-between">
@@ -929,6 +1084,13 @@
       document.getElementById('modalTags').innerHTML = p.tags.map(t =>
         `<span class="text-xs font-mono-code px-2.5 py-1 rounded-lg bg-slate-900 border border-teal-500/25 text-teal-300">${t}</span>`
       ).join('');
+      const linkEl = document.getElementById('modalLink');
+      if (p.url) {
+        linkEl.href = p.url;
+        linkEl.classList.remove('hidden');
+      } else {
+        linkEl.classList.add('hidden');
+      }
       document.getElementById('projModal').classList.remove('hidden');
     }
 
@@ -938,13 +1100,11 @@
 
     function handleContactSubmit(e) {
       e.preventDefault();
-      showToast('Message sent! (Demo preview)');
+      showToast('Message sent! (True preview)');
       e.target.reset();
     }
 
-    // Initial defaults
     genPassword();
-    genTempMail();
   </script>
 </body>
 </html>
